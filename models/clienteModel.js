@@ -42,7 +42,7 @@ function salvarDados(dados) {
 
 //JSON.stringify(dados, null, 2): Para salvar no arquivo de texto, precisamos transformar a lista
 //de objetos JavaScript em texto bruto de novo. O null, 2 serve apenas para salvar o arquivo JSON
-//todo quebrado por linhas e bonitinho, em vez de salvar tudo grudado em uma linha só.
+//todo quebrado por linhas e bonitinho, em vez de salvar tudo grudado em uma linha só.,
 
 //######################################################################################################
 
